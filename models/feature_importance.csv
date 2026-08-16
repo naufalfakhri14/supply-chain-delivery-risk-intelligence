@@ -1,0 +1,107 @@
+Feature,Importance
+cat__Shipping Mode_Standard Class,0.42606092369475673
+cat__Shipping Mode_First Class,0.34856292584187676
+cat__Shipping Mode_Second Class,0.16191083685206178
+cat__Shipping Mode_Same Day,0.027681456396082993
+num__Order Item Discount,0.006023753841930601
+num__Order Item Product Price,0.002329259286361704
+num__Order Item Quantity,0.0016717356425821122
+cat__Customer Segment_Corporate,0.001245351214752654
+cat__Customer Segment_Consumer,0.0011525080026981705
+cat__order_day_of_week_Friday,0.0010075669682543616
+cat__Customer Segment_Home Office,0.0010005289055198487
+cat__order_day_of_week_Monday,0.0009140964426523275
+cat__order_day_of_week_Wednesday,0.0008955966719878034
+cat__order_day_of_week_Saturday,0.000873947771361523
+cat__order_day_of_week_Tuesday,0.0008482299540520964
+cat__order_day_of_week_Thursday,0.0008439517184357422
+cat__order_day_of_week_Sunday,0.0008018418713621544
+cat__Order Region_Western Europe,0.000545091585403171
+cat__Order Region_Caribbean,0.0004403589018301854
+cat__Order Region_Southern Europe,0.00043993873207452927
+cat__Order Region_Oceania,0.0003948590199065937
+cat__Order Region_Canada,0.0003922101829220308
+cat__Order Region_South America,0.00037408399704280985
+cat__Department Name_Fan Shop,0.0003493701154472683
+cat__Market_Europe,0.0003438592095402976
+cat__Department Name_Outdoors,0.00034116146777396874
+cat__Order Region_Northern Europe,0.00033267598490233275
+cat__Order Region_Southeast Asia,0.0003182463253168249
+cat__Order Region_Central America,0.00031591239123108535
+cat__Category Name_Camping & Hiking,0.0003089047086787392
+cat__Order Region_West Asia,0.00030406065016936164
+cat__Market_LATAM,0.00030178163811207234
+cat__Order Region_East of USA,0.0003017179295926817
+cat__Order Region_South Asia,0.0003014806554247198
+cat__Category Name_Cleats,0.0002994175359815096
+cat__Category Name_Women's Apparel,0.00029846815841893056
+cat__Department Name_Golf,0.00029763727256295973
+cat__Department Name_Footwear,0.0002943467990803948
+cat__Order Region_Central Africa,0.00029141619355838066
+cat__Category Name_Fishing,0.0002873478396631909
+cat__Order Region_West of USA ,0.00028418587737826846
+cat__Category Name_Shop By Sport,0.00028212928278322793
+cat__Category Name_Indoor/Outdoor Games,0.0002753349476992618
+cat__Category Name_Water Sports,0.00027437369560808975
+cat__Department Name_Apparel,0.00027325898559331455
+cat__Category Name_Cardio Equipment,0.0002688398614276517
+cat__Category Name_Men's Footwear,0.0002677639498678094
+cat__Order Region_South of  USA ,0.0002589827510673606
+cat__Market_Pacific Asia,0.0002566383280928393
+cat__Order Region_US Center ,0.00025016032373342497
+cat__Market_USCA,0.00024790895089511945
+cat__Category Name_Electronics,0.0002284305054029553
+cat__Order Region_Eastern Asia,0.0002226249654295052
+cat__Order Region_West Africa,0.00020686297309907805
+cat__Order Region_Central Asia,0.00020671013076287403
+cat__Order Region_North Africa,0.00020125153545048322
+cat__Order Region_Eastern Europe,0.000195319851114818
+cat__Order Region_Southern Africa,0.00017713149960586722
+cat__Category Name_Accessories,0.00017250694800327872
+cat__Department Name_Fitness,0.0001586106335347433
+cat__Market_Africa,0.0001537536793288026
+cat__Category Name_Girls' Apparel,0.00014715756959034505
+cat__Category Name_Golf Gloves,0.00014464998280801366
+cat__Department Name_Discs Shop,0.00014252226127080367
+cat__Order Region_East Africa,0.00013655964691877543
+cat__Category Name_Golf Balls,0.0001319675617062594
+cat__Category Name_Trade-In,0.00011773067300943505
+cat__Department Name_Technology,0.00010755555418750252
+cat__Category Name_DVDs,0.00010231756424981736
+cat__Category Name_Hunting & Shooting,9.898381541523728e-05
+cat__Department Name_Book Shop,9.76116138641569e-05
+cat__Category Name_Baseball & Softball,9.7206353958694e-05
+cat__Category Name_Kids' Golf Clubs,9.567309260473728e-05
+cat__Category Name_Cameras ,9.09856218736856e-05
+cat__Category Name_Golf Bags & Carts,8.895135889140428e-05
+cat__Category Name_Hockey,8.88633986569729e-05
+cat__Category Name_Men's Golf Clubs,8.839827453561127e-05
+cat__Category Name_Boxing & MMA,8.658779104142185e-05
+cat__Category Name_Tennis & Racquet,8.532579099266667e-05
+cat__Category Name_Video Games,8.165907827218513e-05
+cat__Category Name_Computers,8.081251498999989e-05
+cat__Category Name_Golf Shoes,7.923201455852454e-05
+cat__Category Name_Lacrosse,7.880346437414559e-05
+cat__Category Name_Consumer Electronics,7.716023284380375e-05
+cat__Category Name_Golf Apparel,7.527331338931241e-05
+cat__Category Name_Toys,7.478637160603472e-05
+cat__Category Name_Children's Clothing,7.45674000065733e-05
+cat__Category Name_Books ,7.237726826397065e-05
+cat__Category Name_Fitness Accessories,7.071369221717029e-05
+cat__Category Name_Pet Supplies,6.804202359773188e-05
+cat__Category Name_Crafts,6.67907756957086e-05
+cat__Department Name_Pet Shop,6.279377367911201e-05
+cat__Category Name_Women's Golf Clubs,5.88534096847324e-05
+cat__Category Name_Garden,5.687280301118069e-05
+cat__Category Name_Music,5.3650290463066376e-05
+cat__Category Name_Soccer,5.195553754076523e-05
+cat__Category Name_Baby ,4.6903374191677286e-05
+cat__Category Name_CDs ,4.3362236539501035e-05
+cat__Category Name_Women's Clothing,3.992431385582725e-05
+cat__Category Name_Sporting Goods,3.543680403009312e-05
+cat__Department Name_Health and Beauty ,3.1996347700903005e-05
+cat__Category Name_Health and Beauty,3.0930107328571835e-05
+cat__Category Name_Basketball,2.0693113166043458e-05
+cat__Category Name_Strength Training,1.9969132125739316e-05
+cat__Category Name_As Seen on  TV!,1.8403391005360644e-05
+cat__Category Name_Men's Clothing,1.7351243044385345e-05
